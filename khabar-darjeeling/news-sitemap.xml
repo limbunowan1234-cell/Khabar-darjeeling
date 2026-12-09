@@ -1,35 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=4337147d-efb6-4378-8dcb-8805041cce84</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T13:13:09.757Z</news:publication_date>
+      <news:title>Bikram Adi Rai’s Gorkhaland Hunger Strike Enters Ninth Day at Namsu Residence</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=0deeb5f6-1b1b-4ee2-9cc6-68db98188ec2</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T08:59:42.284Z</news:publication_date>
+      <news:title>Missing: 7-year-old female dog Abay lost near TV Tower, Darjeeling</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=bccc51b3-061c-47bf-8039-bc400a5f83f7</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-08T04:27:53.174Z</news:publication_date>
       <news:title>Sikkim Father, Son and Daughter Win Five Medals at National Strength Lifting Championship</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=6ed664e2-db9b-43a2-993b-af6b84da2035</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T11:13:58.101Z</news:publication_date>
-      <news:title>Pradhan Cup Season 2 kicks off 20 December at Limbu Busty, ₹1.2 lakh for the winner</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=bb3952a3-7771-48a4-8bfc-46c9715b5161</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T08:45:57.889Z</news:publication_date>
-      <news:title>Masks, Monks and a Jester or Two: Sikkim Marks Kagyed Chaam as Losoong Draws Near</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=587e0bf4-91b5-4de2-b1d3-850685cb88d6</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T08:40:19.196Z</news:publication_date>
-      <news:title>Fasting at His Own Doorstep: Bikram Adi Rai&apos;s Gorkhaland Hunger Strike Moves to Kurseong, and He Dares Hill Leaders to Skip GTA Polls</news:title>
     </news:news>
   </url>
 </urlset>
