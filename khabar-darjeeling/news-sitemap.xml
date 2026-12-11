@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=612faf57-be43-4d54-95de-c74da0012745</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T19:42:20.435Z</news:publication_date>
+      <news:title>Gorkhas of Paschim Banga? Hah! What a convenient way to redefine someone else&apos;s identity without asking them!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=09722566-938e-4016-9d35-a95271f657f7</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T19:00:20.819Z</news:publication_date>
+      <news:title>Snack Wrappers and Energy-Drink Bottles: 87% of Plastic in Himalayan Clean-ups Came From Food and Drink Packaging</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=76e397ac-dd5f-4cad-ad18-9cee71f88b1e</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:57:15.194Z</news:publication_date>
+      <news:title>&apos;Kiren&apos; Is Back: 101-Year-Old Toy Train Steam Engine B-799 Returns to DHR Tracks After Nearly 30 Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=5ad9e63c-8d86-418a-8a22-eaac4a3ab9f2</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-11T10:45:53.073Z</news:publication_date>
+      <news:title>अबको आन्दोलनको नेतृत्व Gen Z ले लिनुपर्छ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=c12c7fbf-9d59-47ea-a456-34c2aded01d9</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T04:32:50.791Z</news:publication_date>
+      <news:title>&quot;Leaders are not the point&quot;: Gorkhaland movement starts next phase, asks every samaj and sanstha to write for winter-session bill</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=4b0aff2a-e2be-4193-8ab4-9d66f3900eb7</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T04:24:20.764Z</news:publication_date>
+      <news:title>If Gorkhaland Becomes a State, What Future Will We Build?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=0e032ff0-9ec1-416a-bf00-3a43ff67a031</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
@@ -22,22 +70,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T07:03:41.429Z</news:publication_date>
       <news:title>Indian Gorkha Janshakti Front (IGJF) leader **Ajoy Edwards** has said he fully supports Bikram Adi Rai&apos;s hunger strike for Gorkhaland.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=4337147d-efb6-4378-8dcb-8805041cce84</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T13:13:09.757Z</news:publication_date>
-      <news:title>Bikram Adi Rai’s Gorkhaland Hunger Strike Enters Ninth Day at Namsu Residence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=0deeb5f6-1b1b-4ee2-9cc6-68db98188ec2</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T08:59:42.284Z</news:publication_date>
-      <news:title>Missing: 7-year-old female dog Abay lost near TV Tower, Darjeeling</news:title>
     </news:news>
   </url>
 </urlset>
