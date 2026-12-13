@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=95bc4ed6-d9cd-4c8b-b10e-67981d056763</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T04:09:12.780Z</news:publication_date>
+      <news:title>From village halls to the PM&apos;s desk: hill societies start writing letters for a Gorkhaland Bill</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=62fb0089-b991-4736-9245-74df5497ef30</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T04:07:16.023Z</news:publication_date>
+      <news:title>Youth rally for Bikram Adi Rai&apos;s hunger strike; supporters plan a second march on the Darjeeling–Kurseong highway</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=728be43c-f83c-44bf-a9d1-1cd2bd12b6ad</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
@@ -38,30 +54,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-11T18:57:15.194Z</news:publication_date>
       <news:title>&apos;Kiren&apos; Is Back: 101-Year-Old Toy Train Steam Engine B-799 Returns to DHR Tracks After Nearly 30 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=5ad9e63c-8d86-418a-8a22-eaac4a3ab9f2</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-11T10:45:53.073Z</news:publication_date>
-      <news:title>अबको आन्दोलनको नेतृत्व Gen Z ले लिनुपर्छ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=c12c7fbf-9d59-47ea-a456-34c2aded01d9</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T04:32:50.791Z</news:publication_date>
-      <news:title>&quot;Leaders are not the point&quot;: Gorkhaland movement starts next phase, asks every samaj and sanstha to write for winter-session bill</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=4b0aff2a-e2be-4193-8ab4-9d66f3900eb7</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T04:24:20.764Z</news:publication_date>
-      <news:title>If Gorkhaland Becomes a State, What Future Will We Build?</news:title>
     </news:news>
   </url>
 </urlset>
