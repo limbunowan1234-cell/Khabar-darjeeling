@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=d0ebc552-a377-4767-b20d-2735ba8ea000</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T15:15:28.000Z</news:publication_date>
+      <news:title>IGJF opposes indefinite bandh; Ajoy Edwards says he will approach Calcutta High Court</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=c9da8b2a-9d9c-49d2-89f8-ac0c9b509ff3</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T11:32:56.354Z</news:publication_date>
-      <news:title>A MOVEMENT MUST NOT STARVE ITS OWN PEOPLE: WHY DARJEELING MUST SAY NO TO ANOTHER STRIKE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=adf2ea88-ae2f-4e1f-b4d8-8a78228e9dbc</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T11:32:11.657Z</news:publication_date>
-      <news:title>A MOVEMENT MUST NOT STARVE ITS OWN PEOPLE: WHY DARJEELING MUST SAY NO TO ANOTHER STRIKE</news:title>
+      <news:title>A Movement Must Not Starve Its Own People: Why Darjeeling Must Say No to Another Strike</news:title>
     </news:news>
   </url>
   <url>
@@ -37,7 +37,7 @@
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T03:36:00.000Z</news:publication_date>
-      <news:title>Day 16: Indefinite hills bandh from today as Bikram Adi Rai&apos;s ultimatum to BJP and interlocutor ends without a reply</news:title>
+      <news:title>Day 16: High Court orders no disruption; Rai withdraws hills bandh, Uttarbanga Sambad reports</news:title>
     </news:news>
   </url>
   <url>
@@ -54,14 +54,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T03:15:56.000Z</news:publication_date>
       <news:title>From a Lone Voice to Collective Consciousness: What is Gen Z&apos;s Responsibility Now?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=8eae6120-464a-4a34-8e9f-0f83a214780a</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-14T15:04:57.000Z</news:publication_date>
-      <news:title>“They came to take one, they saw thousands”: Sonada and Darjeeling rallies, Kalimpong candle march for Bikram Adi Rai on Tuesday</news:title>
     </news:news>
   </url>
 </urlset>
