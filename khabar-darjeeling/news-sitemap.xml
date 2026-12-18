@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=d7cfd35e-62d7-4831-aa20-8759390a5081</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T04:16:02.000Z</news:publication_date>
+      <news:title>Well Played, Bikramadi and the Distinguished Playing XI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=a8b001c9-6153-49af-9a44-e77e0c6a2b6c</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
@@ -38,46 +46,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T11:32:56.354Z</news:publication_date>
       <news:title>A Movement Must Not Starve Its Own People: Why Darjeeling Must Say No to Another Strike</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=fa7a3b77-dd61-46ac-95ed-f03df2f287f9</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T05:47:17.908Z</news:publication_date>
-      <news:title>West Bengal Holiday List 2027 for Darjeeling &amp; Kalimpong (Full Dates)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=110a83c4-2d4d-4ae7-8f9a-6989fa8421fb</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T05:46:31.189Z</news:publication_date>
-      <news:title>Sikkim Govt Holiday List 2027: All 45 Public Holidays (Full Dates)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=f71ad118-6906-4cd2-bc52-d577bfed9d14</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T03:36:00.000Z</news:publication_date>
-      <news:title>Day 16: Rai withdraws hills bandh after High Court order; moved to nursing home, continues fast</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=61636cba-a4a4-4edd-bcfc-44a76af97b2b</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T03:20:37.000Z</news:publication_date>
-      <news:title>“Please manage just for today”: An appeal to stand together for Bikram Adi Rai</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=1308079c-77d2-41fb-9284-07586baa77df</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T03:15:56.000Z</news:publication_date>
-      <news:title>From a Lone Voice to Collective Consciousness: What is Gen Z&apos;s Responsibility Now?</news:title>
     </news:news>
   </url>
 </urlset>
