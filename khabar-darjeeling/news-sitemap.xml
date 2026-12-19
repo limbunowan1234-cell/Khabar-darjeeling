@@ -1,9 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=0b96f35c-555d-4e27-aeed-0f1fa5dc5cc2</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-19T10:51:46.000Z</news:publication_date>
+      <news:title>Half of Darjeeling’s Rural Homes Still Have No Tap Connection, Seven Years Into Jal Jeevan Mission</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=97134f79-474e-4829-8934-b6de3377e163</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-19T10:04:18.000Z</news:publication_date>
+      <news:title>Only One in Five West Bengal Schools Has Internet, the Lowest in India</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=3d9a48e6-3367-41c4-86b7-772f74ca48a8</loc>
     <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
       <news:publication_date>2026-12-19T09:19:00.000Z</news:publication_date>
       <news:title>One in Five Darjeeling Children Is Wasted. In Kalimpong, One in Eleven</news:title>
     </news:news>
@@ -11,7 +27,7 @@
   <url>
     <loc>https://khabardarjeeling.space/article.html?id=0961481e-41a8-45e3-9cd6-a5bf4c7e350d</loc>
     <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
       <news:publication_date>2026-12-19T07:50:42.000Z</news:publication_date>
       <news:title>How Kalimpong&apos;s Women Are Bringing Dry Springs Back to Life</news:title>
     </news:news>
@@ -19,7 +35,7 @@
   <url>
     <loc>https://khabardarjeeling.space/article.html?id=be0fe8a8-d50c-4a6d-91ef-4067c39224e3</loc>
     <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
       <news:publication_date>2026-12-19T06:55:59.000Z</news:publication_date>
       <news:title>Why Darjeeling Tea Is in Trouble: Wages, Prices and Closed Gardens Explained</news:title>
     </news:news>
@@ -102,14 +118,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T15:43:26.000Z</news:publication_date>
       <news:title>A Bengali from Siliguri: “Supporting someone’s identity shouldn’t depend on which community you belong to”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=59fcebae-1a38-40b7-bcb9-150e88454fb6</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T14:54:14.013Z</news:publication_date>
-      <news:title>Pradhan Cup Season 2 fixtures out: 27 matches from 20 December to the 21 March final, all at 1:30 pm</news:title>
     </news:news>
   </url>
 </urlset>
