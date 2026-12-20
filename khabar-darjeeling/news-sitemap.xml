@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=1630ceb7-e4a7-4fe9-87c1-0e8b2d00fe61</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-20T15:39:49.000Z</news:publication_date>
+      <news:title>Bikram Adi Rai Tells Critics to Prove Their Charges, Asks Supporters to Stop ‘Zindabad’ Slogans in His Name</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=ad8a0f2c-a41b-4250-b96a-2e1e5de13000</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-20T15:28:10.000Z</news:publication_date>
+      <news:title>Process for Permanent Political Solution Is Underway, Says CM, but No Framework or Timeline Yet</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=0b96f35c-555d-4e27-aeed-0f1fa5dc5cc2</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
@@ -70,22 +86,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T04:06:52.000Z</news:publication_date>
       <news:title>Bikram Adi Rai Leaves Hospital, Calls 72-Hour Relay Fasts in Every Gram Panchayat: “We Believe in Action, Not Reaction”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=7c046d80-ce18-4495-a813-3de0398850c3</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T17:09:49.000Z</news:publication_date>
-      <news:title>Dewashish George Rai, North Bengal’s Goal Machine, Injured During Match</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=336d07e0-8d88-4cc0-96f0-f49816412768</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-18T16:55:37.000Z</news:publication_date>
-      <news:title>Bikram Adi Rai Invites Bhawesh Bhujel to Debate in Kalimpong on December 21</news:title>
     </news:news>
   </url>
 </urlset>
