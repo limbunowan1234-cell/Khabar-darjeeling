@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=8a443f33-22ad-456f-a889-52f80b93e5a7</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-21T15:45:10.000Z</news:publication_date>
+      <news:title>Bhujel Says He Will Debate Rai on December 31, Not December 21; Wants a Moderator</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=f748e65e-5662-4e41-8934-1f73417b5110</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T09:45:43.009Z</news:publication_date>
+      <news:title>Ferraris on the Silk Route: 25 Supercars Roll From Gangtok Towards Zuluk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=a33038ee-768b-413f-afd0-daef0acdd27a</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T09:45:41.568Z</news:publication_date>
+      <news:title>Ferraris on the Silk Route: 25 Supercars Roll From Gangtok Towards Zuluk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=04a33925-0fd4-462c-bf56-59201d8a42ad</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T09:44:06.010Z</news:publication_date>
+      <news:title>Darjeeling&apos;s GI-Tagged Mandarin Gets Its First Orange Festival, in Siliguri on December 26–27</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=4e259b55-887d-49c0-8bcc-ff9e33df4f3f</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-21T06:52:01.000Z</news:publication_date>
+      <news:title>₹97.36 Crore Approved to Rebuild Gorkha Stadium at Lebong</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=530fed18-1b42-4ee5-a5fa-82bc39d65fe4</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
@@ -22,46 +62,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
       <news:publication_date>2026-12-20T15:28:10.000Z</news:publication_date>
       <news:title>Process for Permanent Political Solution Is Underway, Says CM, but No Framework or Timeline Yet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=0b96f35c-555d-4e27-aeed-0f1fa5dc5cc2</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-19T10:51:46.000Z</news:publication_date>
-      <news:title>Half of Darjeeling’s Rural Homes Still Have No Tap Connection, Seven Years Into Jal Jeevan Mission</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=97134f79-474e-4829-8934-b6de3377e163</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-19T10:04:18.000Z</news:publication_date>
-      <news:title>Only One in Five West Bengal Schools Has Internet, the Lowest in India</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=3d9a48e6-3367-41c4-86b7-772f74ca48a8</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-19T09:19:00.000Z</news:publication_date>
-      <news:title>One in Five Darjeeling Children Is Wasted. In Kalimpong, One in Eleven</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=0961481e-41a8-45e3-9cd6-a5bf4c7e350d</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-19T07:50:42.000Z</news:publication_date>
-      <news:title>How Kalimpong&apos;s Women Are Bringing Dry Springs Back to Life</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=be0fe8a8-d50c-4a6d-91ef-4067c39224e3</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-19T06:55:59.000Z</news:publication_date>
-      <news:title>Why Darjeeling Tea Is in Trouble: Wages, Prices and Closed Gardens Explained</news:title>
     </news:news>
   </url>
 </urlset>
