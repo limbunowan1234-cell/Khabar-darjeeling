@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=bcd09ba8-becc-494a-a620-1f5d136c193b</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T17:38:23.745Z</news:publication_date>
+      <news:title>LD witdagboy: Sahil Lama, the Rising Nepali Rapper from Dooars</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=ac630d43-1d67-485d-9743-a458ddf5b048</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-24T17:37:21.000Z</news:publication_date>
+      <news:title>Reality: Hill Politics and the People&apos;s Responsibility</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=e762e468-fa1a-4249-b77c-812687571500</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
@@ -30,30 +46,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
       <news:publication_date>2026-12-23T19:26:42.000Z</news:publication_date>
       <news:title>Relay Fasts First, Then Delhi: Bikram Adi Rai Calls for an &apos;Intellectual Revolution&apos; Led by Artists</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=3fda8c69-9ed9-4a3c-9b76-26c3f7362976</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:22:33.421Z</news:publication_date>
-      <news:title>Two Namchi Schoolgirls Invited to Republic Day in Delhi for a Safety Idea Built for Girls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=b3c4bb1c-7c7f-4c0a-a8cb-e44b1dca52ea</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-22T17:26:45.000Z</news:publication_date>
-      <news:title>&apos;Time to Think as Gorkhas&apos;: Bharat Tamang Backs Ajay Dahal&apos;s Hunger Strike, Appeals for Unity</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=382efa34-57e5-44ae-bf63-bff020e2a9a9</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T17:25:50.029Z</news:publication_date>
-      <news:title>Deep in Baikunthapur Forest, a Puja Said to Date Back to Devi Chaudhurani Turns 46 on December 23</news:title>
     </news:news>
   </url>
 </urlset>
