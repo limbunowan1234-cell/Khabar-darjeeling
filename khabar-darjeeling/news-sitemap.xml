@@ -1,27 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=1fc13281-ab34-4703-8d7d-fe6a548ff9eb</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T16:50:41.041Z</news:publication_date>
+      <news:title>The rarer your answer, the deeper you dive</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=55003f7b-ad9b-4ab9-af25-d4888a81bcdc</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T15:36:25.000Z</news:publication_date>
+      <news:title>Saubhagya penalty sends champions Limbu Busty FC past Singla Sirubari FC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://khabardarjeeling.space/article.html?id=a1d413b3-d223-40cd-9077-f1f2aafa2a73</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T15:36:25.000Z</news:publication_date>
+      <news:title>Kharkay FC hit six past M D FC as Shanti Busty Youth Winter Cup opens</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=38c60d91-2dd6-4b8a-ae2e-a5fca945e9a7</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T11:19:48.000Z</news:publication_date>
       <news:title>Gorkha Naya Pusta: new youth group says it is “not a political party”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=bcd09ba8-becc-494a-a620-1f5d136c193b</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T17:38:23.745Z</news:publication_date>
-      <news:title>LD witdagboy: Sahil Lama, the Rising Nepali Rapper from Dooars</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=ac630d43-1d67-485d-9743-a458ddf5b048</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-24T17:37:21.000Z</news:publication_date>
-      <news:title>Reality: Hill Politics and the People&apos;s Responsibility</news:title>
     </news:news>
   </url>
 </urlset>
