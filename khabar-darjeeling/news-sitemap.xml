@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=38c60d91-2dd6-4b8a-ae2e-a5fca945e9a7</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T11:19:48.000Z</news:publication_date>
+      <news:title>Gorkha Naya Pusta: new youth group says it is “not a political party”</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=bcd09ba8-becc-494a-a620-1f5d136c193b</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
@@ -14,14 +22,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
       <news:publication_date>2026-12-24T17:37:21.000Z</news:publication_date>
       <news:title>Reality: Hill Politics and the People&apos;s Responsibility</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=e762e468-fa1a-4249-b77c-812687571500</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
-      <news:publication_date>2026-12-24T12:33:42.000Z</news:publication_date>
-      <news:title>Before the Fast, Bikram Adi Rai Wrote to the President, PM and Home Minister: Table the Gorkhaland Bill</news:title>
     </news:news>
   </url>
 </urlset>
