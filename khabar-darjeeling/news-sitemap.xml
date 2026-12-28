@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://khabardarjeeling.space/article.html?id=47e7b504-e11d-460d-9e89-a12bed476bbf</loc>
+    <news:news>
+      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
+      <news:publication_date>2026-12-28T15:22:16.000Z</news:publication_date>
+      <news:title>Bikram Adi Rai to meet Gen-Z youths of Margaret&apos;s Hope and Balasun on 30 December</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://khabardarjeeling.space/article.html?id=30b98c81-ffd0-4ffa-8d9f-4b87b2eeb73e</loc>
     <news:news>
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>ne</news:language></news:publication>
@@ -30,46 +38,6 @@
       <news:publication><news:name>Khabar Darjeeling</news:name><news:language>hi</news:language></news:publication>
       <news:publication_date>2026-12-27T08:26:21.000Z</news:publication_date>
       <news:title>Bikram Adi Rai tells Gen-Z youths: argue for Gorkhaland with reason, not emotion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=fad98fe4-a0d6-41a8-87f5-c4cfcdec1762</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T18:37:34.262Z</news:publication_date>
-      <news:title>Track From the Darjeeling Hills Now Carries Arunachal&apos;s First Toy Train</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=5ca673ea-d066-48a5-93d3-fdd6d70fa341</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T18:35:28.843Z</news:publication_date>
-      <news:title>Darjeeling Is India&apos;s No. 2 Trending Travel Destination on Google in 2026, Ahead of Kashmir and Goa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=55003f7b-ad9b-4ab9-af25-d4888a81bcdc</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T15:36:25.000Z</news:publication_date>
-      <news:title>Saubhagya penalty sends champions Limbu Busty FC past Singla Sirubari FC</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=a1d413b3-d223-40cd-9077-f1f2aafa2a73</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T15:36:25.000Z</news:publication_date>
-      <news:title>Kharkay FC hit six past M D FC as Shanti Busty Youth Winter Cup opens</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://khabardarjeeling.space/article.html?id=38c60d91-2dd6-4b8a-ae2e-a5fca945e9a7</loc>
-    <news:news>
-      <news:publication><news:name>Khabar Darjeeling</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T11:19:48.000Z</news:publication_date>
-      <news:title>Gorkha Naya Pusta: new youth group says it is “not a political party”</news:title>
     </news:news>
   </url>
 </urlset>
